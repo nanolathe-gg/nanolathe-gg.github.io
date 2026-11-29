@@ -524,3 +524,13 @@ catalogued bytes. The merged release inventory now records all 298 packages,
 1,001,273,458 download bytes and 2,897,721,636 expanded bytes, including the
 four Cavedog bonus maps the earlier record missed. These assets keep their
 original terms and are outside the website code's MIT license.
+
+## November 29, 2026 Centre Citadel compatibility package
+
+`centre-citadel-v2-2@r2010-compat1` keeps the original OTA, TNT and credits
+and includes the map's required community feature definitions and art. The
+feature definitions are fallbacks so an installed mod keeps its existing
+definitions. The new archive uses an immutable release filename and the
+same minimap bytes. See the engine's
+[community map package research](https://github.com/nanolathe-gg/nanolathe/blob/main/research/extensions/community-map-packages.md)
+for the source identities and compatibility evidence.
