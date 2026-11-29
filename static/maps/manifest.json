@@ -7531,9 +7531,9 @@
     {
       "ai": "yes",
       "archive": {
-        "url": "https://github.com/nanolathe-gg/nanolathe-gg.github.io/releases/download/maps/centre-citadel-v2-2-r2010.zip",
-        "size": 8516259,
-        "sha256": "592e3470beab37fc49d565db19c1f3114b9a1bd5ffffae1acb23822c0c273cc9"
+        "url": "https://github.com/nanolathe-gg/nanolathe-gg.github.io/releases/download/maps/centre-citadel-v2-2-r2010-compat1.zip",
+        "size": 21363074,
+        "sha256": "e11bb8eaec2bb09e6a7de4a5e7b684fb2bc7af604e9731dd40cced0659175c5d"
       },
       "homepage": "https://ta-archive.com/maps/centre-citadel-v2-2/",
       "id": "centre-citadel-v2-2",
@@ -7552,16 +7552,14 @@
       "name": "Centre Citadel V2-2",
       "players": 10,
       "preview": {
-        "url": "https://nanolathe.gg/maps/previews/centre-citadel-v2-2-r2010.png",
+        "url": "https://nanolathe.gg/maps/previews/centre-citadel-v2-2-r2010-compat1.png",
         "size": 9110,
         "sha256": "5c5d7f19e45ef72c672501bb3069f6d9c0b0ee71f2c5bd0be219b894fed3e39a"
       },
-      "requires": [
-        "community-features"
-      ],
+      "requires": [],
       "sizemap": "40x40",
       "summary": "40 x 40  Defend the Citadel",
-      "version": "r2010",
+      "version": "r2010-compat1",
       "year": 2010
     },
     {
